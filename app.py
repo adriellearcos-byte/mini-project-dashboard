@@ -1,6 +1,6 @@
 import streamlit as st
 import pandas as pd
-import plotly.express as px
+import plotpy.express as px
 
 # LOAD DATASET
 df = pd.read_csv("data.csv")
